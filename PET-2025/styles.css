@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+h1, h2{
+    font-family: "Playwrite US Trad", cursive;
+}
+
+h2 {
+    padding-bottom: 15px;
+}
+
+.container {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column; /* Alinha um abaixo do outro dentro da DIV | Só funciona usando o display: flex */
+    align-items: center; /* Alinhar tudo dentro da DIV | Só funciona usando o display: flex */
+    min-height: 100vh;
+    justify-content: center;
+}
+
+.image {
+    width: 200px;
+}
+
+button {
+    font-family: "Raleway", sans-serif;
+    background-color: #ff70d5;
+    padding: 12px 20px 12px;
+    border-radius: 10px;
+    border: none;
+    color: aliceblue;
+}
+
+button:hover {
+    background-color: #d642aa;
+}
