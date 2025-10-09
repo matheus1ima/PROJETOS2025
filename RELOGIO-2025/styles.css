@@ -1,0 +1,44 @@
+body { 
+  margin: 0;
+  padding: 0;
+  /* remove a margem padrão do body para evitar espaços indesejados */
+  min-height: 100vh; 
+  /* min-height: ocupa no mínimo a altura da viewport, mas se precisar pode ocupar mais*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* display: flex + justify/align: centraliza horizontal e verticalmente */
+  transition: background-color 300ms ease, color 300ms ease;
+  /* Transição suave quando JS mudar a cor de fundo via classes de período */
+  color: #111;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  /* Cor de texto padrão que vai mudar dependendo do estado do horário e fonte */
+}
+
+.container {
+    max-width: 420px; /* max-width limita a largura para manter leitura confortável */
+    width: 92%;
+    text-align: center; /* text-align centraliza o texto dentro */
+    padding: 24px; /* padding cria respiro */
+    border-radius: 16px;
+
+    /* Sombra leve para dar foco sem exagero */
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    background: rgba(255, 255, 255, 0.36); /* leve translucidez */
+    backdrop-filter: blur(6px);
+}
+
+#relogio {
+    font-size: clamp(2.2rem, 6vw, 4rem); /* responsivo: cresce em telas maiores */
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    margin: 0;
+    animation: breathe 3.6s ease-in-out infinite; /* Animação de “respiração” para dar vida */
+}
+
+#humor {
+  margin-top: 12px;
+  font-size: clamp(1rem, 2.6vw, 1.25rem);
+  line-height: 1.5;
+  opacity: 0.9;
+}
